@@ -27,32 +27,38 @@ Electromagnetic Theory is historically considered one of the most mathematically
 ### 📑 Comprehensive Syllabus & Covered Topics 
 
 1. **Vector Calculus & Foundations:**
-   - Orthogonal Coordinate Systems (Cartesian, Cylindrical, Spherical)
+   - Vector Algebra & Orthogonal Coordinate Systems (Cartesian, Cylindrical, Spherical)
    - Vector Differential Operators: Gradient ($\nabla$), Divergence ($\nabla \cdot$), and Curl ($\nabla \times$)
-   - Integral Theorems: Divergence (Gauss's) Theorem and Stokes' Theorem
+   - Field Integrals and Integral Theorems: Gradient, Divergence (Gauss's), and Stokes' Theorems
 
-2. **Electrostatic Fields in Media:**
-   - Coulomb's Law and Electric Field Intensity ($\mathbf{E}$)
-   - Gauss's Law (Integral & Differential forms) and Electric Flux Density ($\mathbf{D}$)
-   - Electric Potential ($V$), Poisson's and Laplace's Equations
-   - Dielectric Interfaces, Polarization ($\mathbf{P}$), and Boundary Conditions
-   - Capacitance calculation and Electrostatic Energy Storage
+2. **Electrostatics, Media & Boundary-Value Problems:**
+   - Coulomb's Law, Electric Field Intensity ($\mathbf{E}$), and Gauss's Law (Integral & Differential forms)
+   - Electric Potential ($V$), Conductors, Ohm's Law, and Continuity Equation
+   - Dielectrics, Polarization ($\mathbf{P}$), Electric Flux Density ($\mathbf{D}$), and Boundary Conditions
+   - Capacitance Calculation and Electrostatic Energy Storage
+   - Poisson's & Laplace's Equations: Fourier Series, Separation of Variables, and Method of Images
 
-3. **Magnetostatic Fields:**
-   - Biot–Savart Law and Ampère's Circuital Law
-   - Magnetic Flux Density ($\mathbf{B}$) and Vector Magnetic Potential ($\mathbf{A}$)
-   - Magnetic Materials, Magnetization ($\mathbf{M}$), and Inductance Calculations
+3. **Magnetostatic Fields & Materials:**
+   - Lorentz Force, Biot–Savart Law, and Ampère's Circuital Law
+   - Magnetic Flux Density ($\mathbf{B}$), Field Intensity ($\mathbf{H}$), and Vector Magnetic Potential ($\mathbf{A}$)
+   - Magnetic Materials, Magnetization ($\mathbf{M}$), Boundary Conditions, and Hysteresis
+   - Magnetic Circuits, Torque, Energy Storage, and Inductance Calculations
 
 4. **Time-Varying Fields & Electrodynamics:**
-   - Faraday's Law of Electromagnetic Induction and Lenz's Law
-   - Maxwell’s Displacement Current Hypothesis
-   - Complete Set of Maxwell's Equations (Time-domain and Phasor representations)
-   - Time-varying Boundary Conditions
+   - Faraday's Law of Electromagnetic Induction and Lenz's Law (Transformer & Motional EMF)
+   - Maxwell’s Displacement Current Hypothesis and Complete Maxwell's Equations (Time-domain & Phasor)
+   - Time-Varying Boundary Conditions, 1D Wave Equation (d'Alembert), and TEM Wave Structure
 
-5. **Introductory Plane Waves:**
-   - Helmholtz Wave Equation in Lossless and Dissipative Media
-   - Intrinsic Impedance, Phase Velocity, and Skin Depth
-   - Power Flow and the Poynting Vector ($\mathbf{S}$)
+5. **Plane Electromagnetic Waves:**
+   - Helmholtz Wave Equation in Lossless and Lossy Media (Intrinsic Impedance, Skin Depth, Group Velocity & Dispersion)
+   - Power Flow, Poynting Vector ($\mathbf{S}$), and Wave Polarization (Linear, Circular, Elliptical)
+   - Normal & Oblique Incidence: Standing Waves, Multi-Layer Impedance, Fresnel Coefficients, Brewster Angle, and TIR
+
+6. **Transmission Line Theory:**
+   - Distributed-Parameter Model and Telegrapher's Equations (Time-domain & Phasor)
+   - Characteristic Impedance ($Z_0$), Reflection Coefficient ($\Gamma$), SWR, and Input Impedance ($Z_{\text{in}}$)
+   - Smith Chart Fundamentals and Stub Impedance Matching (Single & Double Stub)
+   - Lossy & Distortionless Lines (Heaviside Condition) and Time-Domain Transients (Bounce Diagrams)
 
 ---
 
